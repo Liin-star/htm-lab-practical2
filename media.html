@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Visual Guide — Clothing Materials Guide</title>
+    <meta name="description" content="Visual guide to clothing materials featuring responsive images, fabric texture videos, and audio descriptions of textile properties." />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="canonical" href="https://example.com/media.html" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+    <a href="#main">Skip to content</a>
+    
+    <header>
+        <h1>Clothing Materials Guide</h1>
+        <nav aria-label="Primary">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Fabrics</a></li>
+                <li><a href="media.html" aria-current="page">Fabrics Guide</a></li>
+                <li><a href="extras.html">Material Data</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <article>
+            <header>
+                <h2>Visual Guide to Clothing Materials</h2>
+                <p>Explore fabrics through images, videos, and audio descriptions to understand their unique characteristics and applications.</p>
+            </header>
+
+            <section>
+                <h3>Responsive Fabric Showcase</h3>
+                <figure>
+                    <picture>
+                        <source srcset="assets/images/hero-large.jpg" media="(min-width: 1000px)">
+                        <source srcset="assets/images/hero-medium.jpg" media="(min-width: 600px)">
+                        <img src="assets/images/hero-small.jpg" alt="Collection of various fabric swatches showing different textures including cotton, silk, wool, denim, and synthetic materials arranged on a wooden surface" width="800" height="800">
+                    </picture>
+                    <figcaption>Responsive image showcasing various clothing materials using the <code>&lt;picture&gt;</code> element to deliver optimal image sizes for different screen resolutions.</figcaption>
+                </figure>
+            </section>
+
+            <section>
+                <h3>Fabric Texture Comparison</h3>
+                <p>This video demonstrates the visual and tactile differences between common clothing materials, showing how light reflects differently off various fabric surfaces.</p>
+                <video controls width="640" poster="assets/images/hero-medium.jpg">
+                    <source src="assets/video/sample.mp4" type="video/mp4">
+                    <source src="assets/video/sample.webm" type="video/webm">
+                    <track src="assets/captions/sample.vtt" kind="captions" srclang="en" label="English" default>
+                    Sorry, your browser doesn't support embedded videos. The video shows close-up views of cotton, silk, wool, and synthetic fabric textures.
+                </video>
+            </section>
+
+            <section>
+                <h3>Audio Guide: Fabric Properties</h3>
+                <p>Listen to our textile expert explain the key properties that make each material suitable for different types of clothing and weather conditions.</p>
+                
+                <audio controls>
+                    <source src="assets/audio/sample.mp3" type="audio/mpeg">
+                    <source src="assets/audio/fabric-properties-guide.ogg" type="audio/ogg">
+                    Your browser does not support the audio element. The audio discusses breathability, moisture-wicking, and insulation properties of various fabrics.
+                </audio>
+            </section>
+
+            <section>
+                <h3>Material Comparison Gallery</h3>
+                
+                <figure>
+                
+                    <img src="assets/images/cotton.jpg" alt="Close-up macro photograph of cotton fabric showing the plain weave pattern with visible individual cotton fibers and natural texture" width="400" height="600">
+                    <figcaption>Cotton fabric showing natural fiber structure and plain weave construction</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="assets/images/wool.jpg" alt="Detailed view of merino wool fabric displaying the characteristic scales and crimp of wool fibers in a soft, dense textile structure"  width="600">
+                    <figcaption>Merino wool demonstrating natural crimp and insulating air pockets</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="assets/images/silk.jpg" alt="Luxury silk fabric in motion showing its characteristic lustrous surface and fluid draping properties under studio lighting" width="500" >
+                    <figcaption>Silk fabric showcasing natural luster and draping characteristics</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="assets/images/synthetic.jpg" alt="Modern synthetic fabric blend showing uniform texture and technical construction designed for athletic wear with moisture-wicking properties"  width="500" height="900">
+                    <figcaption>Synthetic performance blend designed for athletic wear</figcaption>
+                </figure>
+            </section>
+
+            <section>
+                <h3>Sustainability Spotlight</h3>
+                <p>Modern textile innovation focuses on environmental responsibility. Learn about eco-friendly materials and production methods through our multimedia resources.</p>
+                
+                <figure>
+                    <img src="assets/images/cotton field.jpg" alt="Panoramic view of an organic cotton field with white cotton bolls ready for harvest under clear blue sky, representing sustainable agriculture" >
+                    <figcaption>Organic cotton field demonstrating sustainable textile agriculture</figcaption>
+                </figure>
+            </section>
+
+            <aside aria-label="Technical specifications">
+                <h4>Image Technical Notes</h4>
+                <p>All images use appropriate compression and alt text for accessibility. The responsive image system delivers optimized file sizes based on viewport width to improve loading performance across devices.</p>
+                <p>Video content includes caption tracks for accessibility compliance and supports multiple formats for broad browser compatibility.</p>
+            </aside>
+        </article>
+    </main>
+
+    <footer>
+        <address>
+            Contact our textile experts: <a href="mailto:fabricsmallo@gmail.com">fabricsmallo@gmail.com</a><br>
+            Department of Textile Engineering, Fashion Institute
+        </address>
+        <p>&copy; <time datetime="2025">2025</time> Clothing Materials Guide. All rights reserved.</p>
+    </footer>
+</body>
+</html>
